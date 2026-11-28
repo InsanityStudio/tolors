@@ -22,3 +22,9 @@ It is entirely vibe coded. It still follows the philosophy I made TUTQ with - ma
 Updates to TOLORS are simply a matter of going to [the source text](https://scratch.mit.edu/discuss/post/9319489/source), clicking Ctrl+S and uploading the scratch.mit.edu.txt file to this repo. The website does the rest.
 
 <sup>I know the thread is called TIAULORS (The Informal and Unofficial List of Rejected Suggestions) but for consistency (they keep changing the name) I'm keeping it as TOLORS.</sup>
+
+## How search works
+
+The search lives in `search.js` (the page UI is in `script.js`). Every word you type must appear somewhere in the entry, in any order. Plurals and simple word forms count as the same word (block/blocks, censor/censoring), the start of a word counts while you type, punctuation and hyphens are ignored, and a longer word with one typo still matches if nothing else does. Results are ranked with title matches first. Typing an entry number such as `1.5` works exactly as before.
+
+To check changes, run `node --test` for the tests and `node tests/benchmark.js` for timing (Node 18+, no installs needed).

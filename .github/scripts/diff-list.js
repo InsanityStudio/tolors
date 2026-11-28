@@ -12,7 +12,7 @@
  * plus an addition. Prints a plain-text log and appends a Markdown version to
  * $GITHUB_STEP_SUMMARY when run in GitHub Actions.
  *
- * The entry splitting mirrors parseSuggestions() in script.js.
+ * The entry splitting mirrors parseSuggestions() in search.js.
  */
 const fs = require('fs');
 
