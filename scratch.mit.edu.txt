@@ -175,7 +175,7 @@ Even if a block such as the one below doesn't actually cause users to see bad wo
 [big][b][u]2. The Coding Interface[/u][/b][/big]
 
 [b]2.1 [url=https://scratch.mit.edu/discuss/post/1958869/]Live or private collaboration[/url][/b]
-Any forum of collaboration that involves live editing (similar to Google Docs) or the project only being viewable to users added to work on it would be difficult to moderate not only due to technological limitations but also because it could lead to private messaging; for more information, see #8.1 on this list and [url=https://scratch.mit.edu/discuss/post/9245581/]this post[/url].  If you would like to work on a project with another Scratcher, you can remix each others' projects.
+Any form of collaboration that involves live editing (similar to Google Docs) or the project only being viewable to users added to work on it would be difficult to moderate not only due to technological limitations but also because it could lead to private messaging; for more information, see #8.1 on this list and [url=https://scratch.mit.edu/discuss/post/9245581/]this post[/url].  If you would like to work on a project with another Scratcher, you can remix each others' projects.
 
 Other forms of collaboration, such as a [url=https://scratch.mit.edu/discuss/topic/322107/]turn-based collaboration system[/url] for shared projects, are NOT rejected. 
 
