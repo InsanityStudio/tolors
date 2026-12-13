@@ -68,7 +68,7 @@ To more easily copy and paste entries here, you may use [url=https://scratch.mit
 [b]1.1 [url=https://scratch.mit.edu/discuss/post/634620/]"Broadcast received" boolean block[/url][/b]
 This in theory would allow a project to detect when a broadcast is sent, but there is ambiguity on how this would work.  Would it return true if the broadcast was run at any point after the green flag was clicked, or only on the instant the broadcast was run, or something else?  Workarounds for this block exist depending on your intended use; for more information, see [url=https://scratch.mit.edu/discuss/post/9091338/]this post[/url].
 
-This extends to a "message recieved number times" block, which would not completely resolve the ambiguity. See [url=https://scratch.mit.edu/discuss/topic/882003/?page=1#post-9319228]this post[/url]. 
+This extends to a "message received number times" block, which would not completely resolve the ambiguity. See [url=https://scratch.mit.edu/discuss/topic/882003/?page=1#post-9319228]this post[/url]. 
 
 However, the blocks "repeat until broadcast received" and "wait until broadcast received" are NOT rejected.  You can discuss them on [url=https://scratch.mit.edu/discuss/topic/324844/]this topic[/url].
 
@@ -233,8 +233,8 @@ If a Scratch project is unshared, then it is not intended to be seen by anybody 
 
 While the Scratch Team is open to implementing features to make collaboration easier, allowing Scratchers to view others' unshared projects is not the solution.  For more information, see [url=https://scratch.mit.edu/discuss/post/6358631/]this post[/url].
 
-[b]3.7 [url=https://scratch.mit.edu/discuss/post/8649601/]Ban the use of AI images in Scratch projects[/url][/b]
-It is not possible to tell with 100% certainty whether or not a particular image was made with AI, and this would only get more difficult as AI improves, so it would not be possible to enforce such a ban.  Moreover, AI has some benefits for enhancing creativity, including making it easier for Scratchers to make the costumes they want for their coding-focused projects, as well as inspiring Scratchers to make new stories based on the images they generate.  As long as proper credit is given to the tool used to generate the images, it is allowed to use AI images in Scratch projects.
+[b]3.7 [url=https://scratch.mit.edu/discuss/post/8649601/]Ban the use of AI images[/url] or [url=https://scratch.mit.edu/discuss/post/9546628]AI code[/url] in Scratch projects[/b]
+It is not possible to tell with 100% certainty whether or not a particular image or piece of code was made with AI, and this would only get more difficult as AI improves, so it would not be possible to enforce such a ban.  Moreover, AI has some benefits for enhancing creativity, including making it easier for Scratchers to make the costumes they want for their coding-focused projects or code for art-focused project, as well as potentially inspiring Scratchers to make new stories based on the stuff they generate.  As long as proper credit is given to the tool used to generate whatever was generated, using AI in Scratch projects is allowed.
 
 [b]3.8 [url=https://scratch.mit.edu/discuss/post/9038420/]Short-form Scratch content[/url][/b]
 Some Scratchers have suggested a way to browse Scratch projects by scrolling through short projects, similarly to YouTube and other social media websites, commonly called "Scratch Shorts."  The problem with this is that Scratch projects do not have a definitive runtime, so any system that attempts to determine the "length" of a Scratch project simply would not work like it does on YouTube and other video-based social media websites.  Note also that a system to browse random projects is rejected; for more information, see #8.8 on this list.
